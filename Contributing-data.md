@@ -12,25 +12,9 @@ Here’s how to contribute or add data to the OEPS.
 
 `[Theme Abbreviation][2-digit number]_[Spatial Scale].csv`
 
-For example, the Policy theme dataset on Prison Incarceration Rates (PS01) at the county-level is `PS01_C.csv`. The same dataset at the state level is `PS01_S.csv`, at the tract-level would be `PS01_T.csv`, and at the zip code level would be `PS01_Z.csv`.
+For example, the Policy theme dataset on Prison Incarceration Rates (PS01) at the county-level is `PS01_C.csv`. The same dataset at the state level is `PS01_S.csv`, at the tract-level would be `PS01_T.csv`, and at the zip code level would be `PS01_Z.csv`. See below for more on File Name Standards. 
 
-## File Name Standards
-
-### Theme Abbreviations
-* Policy: PS
-* Health: Health*, Access*
-* Demographic: DS
-* Economic: EC
-* Physical Environment: BE
-* COVID-19: COVID
-
-### Spatial Scales
-Tract: T
-Zip/ZCTA: Z
-County: C
-State: S
-
-5. ## Follow formatting guidelines. Follow our additional [data format standards](https://oeps.ssd.uchicago.edu/standards) for labeling geographic identifiers (GEOIDs) and other formatting. Please also make note of the following guidelines: 
+5. **Follow formatting guidelines.** Follow our additional [data format standards](https://oeps.ssd.uchicago.edu/standards) for labeling geographic identifiers (GEOIDs) and other formatting. Please also make note of the following guidelines: 
 
 * Variables names should be no more than 10 characters
 * Numeric observations should be rounded to the nearest tenth (two decimal places)
@@ -50,3 +34,20 @@ State: S
 > * Data source, year
 > * Metadata (or name of file, i.e. Parks_Cover.md)
 > * Spatial scale(s)
+
+## File Name Standards
+
+### Theme Abbreviations
+* Policy: PS
+* Health: Health*, Access*
+* Demographic: DS
+* Economic: EC
+* Physical Environment: BE
+* COVID-19: COVID
+
+### Spatial Scales
+* Tract: T
+* Zip/ZCTA: Z
+* County: C
+* State: S
+
