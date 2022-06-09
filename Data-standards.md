@@ -6,7 +6,7 @@ All final .csv datasets are named using the following convention:
 
 For example, the Policy theme dataset on Prison Incarceration Rates (PS01) at the county-level is `PS01_C.csv`. The same dataset at the state level is `PS01_S.csv`, at the tract-level would be `PS01_T.csv`, and at the zip code level would be `PS01_Z.csv`.
 
-### Theme Abbreviations:
+### Theme Abbreviations
 * Policy: PS
 * Health: Health, Access
 * Demographic: DS
@@ -14,7 +14,7 @@ For example, the Policy theme dataset on Prison Incarceration Rates (PS01) at th
 * Physical Environment: BE
 * COVID-19: COVID
 
-### Spatial Scales:
+### Spatial Scales
 * Tract: T
 * Zip/ZCTA: Z
 * County: C
