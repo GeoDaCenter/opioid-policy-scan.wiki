@@ -2,7 +2,7 @@ Here’s how to contribute or add data to the OEPS.
 
 ## Contributing data
 
-1. **Clone the OEPS repo. **This is essentially creating a remote repository of the main repo on your local device. [See here for instructions on how to clone a repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository). 
+1. **Clone the OEPS repo.** This is essentially creating a remote repository of the main repo on your local device. [See here for instructions on how to clone a repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository). 
 
 2. **Create your own branch.** This will allow you to make edits (add or update data, metadata, etc) locally on your own device, and then issue a pull request to merge with the main branch. [See here for more instructions on creating branches](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository). 
 
@@ -39,7 +39,7 @@ For example, the Policy theme dataset on Prison Incarceration Rates (PS01) at th
 
 ### Theme Abbreviations
 * Policy: PS
-* Health: Health*, Access*
+* Health: Health, Access
 * Demographic: DS
 * Economic: EC
 * Physical Environment: BE
