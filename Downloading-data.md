@@ -4,6 +4,6 @@ Clone this repo and access data locally through your computer/device. By cloning
 ## OEPS Explorer
 Use the OEPS Explorer’s Download feature at https://oeps.netlify.app/download to download the entire data warehouse at once, or filter and download datasets by theme and/or spatial scale. With one click, you can download the complete data warehouse as a ZIP file or TAR Bell file.
  
-<img width="400" alt="Screen Shot 2022-06-08 at 1 29 20 PM" src="https://user-images.githubusercontent.com/49726781/172856489-a13fc23e-b78c-473b-9932-dc4126fc8042.png">
+<img width="500" alt="Screen Shot 2022-06-08 at 1 29 20 PM" src="https://user-images.githubusercontent.com/49726781/172856489-a13fc23e-b78c-473b-9932-dc4126fc8042.png">
 
 
