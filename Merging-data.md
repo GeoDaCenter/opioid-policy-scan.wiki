@@ -1,4 +1,4 @@
-## Merging or enabling spatial data for GIS, mapping, and spatial analysis
+## Merging with spatial data for GIS, mapping, and spatial analysis
 
 To use OEPS data for mapping ong spatial analysis, you need to enable it as spatial data. An easy way to do this is by merging the non-spatial csv data with a spatial data format called a shapefile. A **shapefile** is a spatial data format file for storing the geometric location and attributes of geographic features, such as points, lines, and polygons. In the case of the OEPS, think of the shapes or geometries of all US states, counties, Census tracts, and zip codes. It is easy to merge the non-spatial with the spatial based on their matching geographic identifiers, sometimes called GEOIDs or FIPS codes. Read on for more information about how to do this. 
 
