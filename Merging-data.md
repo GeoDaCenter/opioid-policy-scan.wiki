@@ -1,6 +1,6 @@
 ## Merging with spatial data for GIS, mapping, and spatial analysis
 
-To use OEPS data for mapping ong spatial analysis, you need to enable it as spatial data. An easy way to do this is by merging the non-spatial csv data with a spatial data format called a shapefile. A **shapefile** is a spatial data format file for storing the geometric location and attributes of geographic features, such as points, lines, and polygons. In the case of the OEPS, think of the shapes or geometries of all US states, counties, Census tracts, and zip codes. It is easy to merge the non-spatial with the spatial based on their matching geographic identifiers, sometimes called GEOIDs or FIPS codes. Read on for more information about how to do this. 
+To use OEPS data for mapping or spatial analysis, you need to enable it as spatial data. An easy way to do this is by merging the non-spatial csv data with a spatial data format called a shapefile. A **shapefile** is a spatial data format file for storing the geometric location and attributes of geographic features, such as points, lines, and polygons. In the case of the OEPS, think of the shapes or geometries of all US states, counties, Census tracts, and zip codes. It is easy to merge the non-spatial with the spatial based on their matching geographic identifiers, sometimes called GEOIDs or FIPS codes. Read on for more information about how to do this. 
 
 **Note:** Some geographic identifiers or FIPS codes start with the numeric 0, such as in the case of 01 (state), 01211 (county), 01211445377 (Census tract), or 07436 (zip code). This is sometimes referred to as a ‘leading zero’ (or ‘leading 0’). **To maintain the leading zero for all identifiers, make sure your merge variables are both formatted as strings.** See more details in the notes below. 
 
@@ -24,11 +24,11 @@ To use OEPS data for mapping ong spatial analysis, you need to enable it as spat
 * Visualize, map and inspect. 
 
 ### Counties:
-Load the US county geometry shapefile.
-Merge data: Load the county data file (i.e. DS01_C.csv).
-Merge on GEOID (current table key) and COUNTYFP (import table key). IMPORTANT: You may need to change the import table key to a string, from an integer, to maintain the leading zeros. 
-Include all variables, or select only the ones you want, in your merge. 
-Visualize, map and inspect. 
+* Load the US county geometry shapefile.
+* Merge data: Load the county data file (i.e. DS01_C.csv).
+* Merge on GEOID (current table key) and COUNTYFP (import table key). IMPORTANT: You may need to change the import table key to a string, from an integer, to maintain the leading zeros. 
+* Include all variables, or select only the ones you want, in your merge. 
+* Visualize, map and inspect. 
 
 ### Tracts: 
 * Load US Census tracts geometry shapefile.
