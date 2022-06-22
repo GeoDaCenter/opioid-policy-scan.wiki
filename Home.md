@@ -18,3 +18,5 @@ Details on standardizing your data, including data file formats and spatial scal
 ## [Downloading data](https://github.com/GeoDaCenter/opioid-policy-scan/wiki/Downloading-data)
 How and where you can easily access data
 
+## [Merging data](https://github.com/GeoDaCenter/opioid-policy-scan/wiki/Merging-data)
+Merging with spatial data for GIS, mapping, and spatial analysis
