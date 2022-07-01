@@ -16,28 +16,28 @@ To use OEPS data for mapping or spatial analysis, you need to enable it as spati
   * The `geometry` folder contains the shapefiles for all spatial scales selected. 
 11. Follow the instructions for merging OEPS data with your state, county, tract, or zip geometry shapefiles (or altneratively, merge with your own spatial file):
 
-### States:
+### States
 * Load the US state geometry shapefile.
 * Merge data: Load the state data file (i.e. DS01_S.csv).
 * Merge on STATEFP (current table key) and STATEFP (import table key). IMPORTANT: You may need to change the import table key to a string, from an integer, to maintain the leading zeros. 
 * Include all variables, or select only the ones you want, in your merge. 
 * Visualize, map and inspect. 
 
-### Counties:
+### Counties
 * Load the US county geometry shapefile.
 * Merge data: Load the county data file (i.e. DS01_C.csv).
 * Merge on GEOID (current table key) and COUNTYFP (import table key). IMPORTANT: You may need to change the import table key to a string, from an integer, to maintain the leading zeros. 
 * Include all variables, or select only the ones you want, in your merge. 
 * Visualize, map and inspect. 
 
-### Tracts: 
+### Tracts
 * Load US Census tracts geometry shapefile.
 * Merge data: Load the tract data file (i.e. DS01_T.csv). 
 * Merge on GEOID (current table key) and GEOID (import table key). IMPORTANT: You may need to change the import table key to a string, from an integer, to maintain the leading zeros. 
 * Include all variables, or select only the ones you want, in your merge. 
 * Visualize, map and inspect.
 
-### ZIP Codes / ZCTAs:
+### ZIP Codes / ZCTAs
 * Load US ZCTAs geometry shapefile.
 * Merge data: Load the zip code data file (i.e. DS01_Z.csv). 
 * Merge on ZCTA5CE10 (current table key) and ZCTA (import table key). IMPORTANT: You may need to change the import table key to a string, from an integer, to maintain the leading zeros. 
