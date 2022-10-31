@@ -14,7 +14,7 @@ To use OEPS data for mapping or spatial analysis, you need to enable it as spati
   * The `data` folder includes your selected downloaded datasets. 
   * The `docs` folder includes the metadata documentation files for all datasets, in markdown (.md) format.
   * The `geometry` folder contains the shapefiles for all spatial scales selected. 
-11. Follow the instructions for merging OEPS data with your state, county, tract, or zip geometry shapefiles (or altneratively, merge with your own spatial file):
+11. Follow the instructions for merging OEPS data with your state, county, tract, or zip geometry shapefiles (or alternatively, merge with your own spatial file):
 
 ### States
 * Load the US state geometry shapefile.
