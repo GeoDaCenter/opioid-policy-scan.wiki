@@ -24,7 +24,7 @@ For example, the Policy theme dataset on Prison Incarceration Rates (PS01) at th
 
 6. **Document your data. **You must add a metadata documentation file to accompany your dataset contribution(s). Create a markdown (.md) file and add it to the [metadata](https://github.com/GeoDaCenter/opioid-policy-scan/tree/master/data_final/metadata) folder, located within the data_final folder. [Copy this standardized pre-formatted template](https://github.com/GeoDaCenter/opioid-policy-scan/blob/master/data_final/metadata/metadata-template.md) for your metadata description file. Name your .md file clearly to match your dataset, and add it to the metadata folder. 
 
-7.** Submit a pull request.** Pull requests let you tell others about changes you've pushed to your branch. Once a pull request is opened, we can review the potential changes and add follow-up commits before your changes are merged into the main branch. See here for instructions on how to create a pull request. 
+7.**Submit a pull request.** Pull requests let you tell others about changes you've pushed to your branch. Once a pull request is opened, we can review the potential changes and add follow-up commits before your changes are merged into the main branch. See here for instructions on how to create a pull request. 
 
 8. Add an issue to flag your contribution. We use this to track updating the main README and Data Overview table. [Add an issue](https://github.com/GeoDaCenter/opioid-policy-scan/issues) that says something like the the following: 
  
